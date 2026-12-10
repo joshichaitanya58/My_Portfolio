@@ -125,7 +125,7 @@ npm run build
 npm start
 ```
 
-The Express server serves the generated `dist/` folder on [http://localhost:3000](http://localhost:3000). `node server.js` is also supported as a shortcut.
+The Express server serves the generated `dist/` folder on [http://localhost:3000](http://localhost:3000).
 
 > **Note:** The contact form depends on a running backend and valid SMTP configuration. Vercel builds the frontend and deploys the email and health endpoints as serverless functions.
 
