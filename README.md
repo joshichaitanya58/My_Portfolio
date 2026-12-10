@@ -42,7 +42,6 @@ This repository contains my personal developer portfolio. It presents my backgro
 | Frontend | HTML5, CSS3, JavaScript |
 | UI and styling | Bootstrap 5, Bootstrap Icons, Google Fonts |
 | Animations | AOS (Animate On Scroll), Typed.js |
-| Build tooling | Vite |
 | Backend | Node.js, Express.js (JavaScript) |
 | Email | Nodemailer, SMTP |
 | Configuration | dotenv |
@@ -104,30 +103,21 @@ Replace the example values with the settings from your email provider. Do not co
 
 ### 4. Run locally
 
-Start the Vite frontend:
+Start the server:
+
+```bash
+npm start
+```
+
+Or run with auto-reload during development:
 
 ```bash
 npm run dev
 ```
 
-In a second terminal, start the contact-form backend:
+Open [http://localhost:3000](http://localhost:3000) in your browser. The Express server serves the static site from `public/` and handles the contact-form and health-check endpoints.
 
-```bash
-npm run dev:backend
-```
-
-Open [http://127.0.0.1:5173](http://127.0.0.1:5173) in your browser. Vite proxies contact-form and health-check requests to the backend on port 3000.
-
-To create and serve a production build locally:
-
-```bash
-npm run build
-npm start
-```
-
-The Express server serves the generated `dist/` folder on [http://localhost:3000](http://localhost:3000).
-
-> **Note:** The contact form depends on a running backend and valid SMTP configuration. Vercel builds the frontend and deploys the email and health endpoints as serverless functions.
+> **Note:** The contact form depends on a running backend and valid SMTP configuration. Vercel serves the static files from `public/` and deploys the email and health endpoints as serverless functions.
 
 ## Project Structure
 
@@ -141,21 +131,19 @@ My_Portfolio/
 │   └── server.js          # Local Express server
 ├── public/
 │   ├── assets/
-│   │   ├── certificates/ # Certificate images
-│   │   ├── images/       # Project thumbnails and other visuals
-│   │   ├── resume/       # Resume PDF
-│   │   └── me.jpeg       # Profile image
-│   └── summary.json      # Project modal content
-├── src/
-│   ├── scripts/         # JavaScript browser interactions
-│   ├── styles/          # Custom CSS
+│   │   ├── certificates/  # Certificate images
+│   │   ├── images/        # Project thumbnails and other visuals
+│   │   ├── resume/        # Resume PDF
+│   │   └── me.jpeg        # Profile image
+│   ├── scripts/           # JavaScript browser interactions
+│   ├── styles/            # Custom CSS
 │   ├── certificates.html
 │   ├── deployPending.html
 │   ├── inprogress.html
-│   └── index.html
+│   ├── index.html
+│   └── summary.json       # Project modal content
 ├── package.json
-├── vercel.json
-└── vite.config.js
+└── vercel.json
 ```
 
 ## Contact
