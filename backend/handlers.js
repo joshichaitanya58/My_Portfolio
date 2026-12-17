@@ -120,7 +120,7 @@ function sendEmail(req, res) {
                             <td style="padding:30px;">
 
                                 <h2 style="margin:0 0 8px;color:#0f172a;font-size:22px;">
-                                    Hello Admin!
+                                    Hello Chaitanya!
                                 </h2>
 
                                 <p style="margin:0 0 25px;color:#64748b;font-size:14px;line-height:1.7;">
@@ -148,7 +148,7 @@ function sendEmail(req, res) {
                                     <tr>
                                         <td style="padding:15px;">
                                             <p style="margin:0 0 5px;color:#64748b;font-size:12px;font-weight:bold;">
-                                                EMAIL ADDRESS
+                                                SENDER EMAIL ADDRESS
                                             </p>
                                             <a href="mailto:${safeEmail}"
                                                 style="color:#2563eb;font-size:15px;text-decoration:none;font-weight:600;">
@@ -208,15 +208,13 @@ function sendEmail(req, res) {
                                 </h3>
 
                                 <p style="margin:0;color:#94a3b8;font-size:12px;line-height:1.7;">
-                                    Full Stack Developer | Data Enthusiast
+                                    Full Stack Developer | Data Analyst | Software Tester
                                 </p>
 
                                 <div style="height:1px;background:#334155;margin:20px 0;"></div>
 
                                 <p style="margin:0;color:#94a3b8;font-size:11px;line-height:1.7;">
-                                    Sent via Chaitanya Joshi Portfolio Contact Form.
-                                    <br>
-                                    This is an automated notification email.
+                                    Sent via Chaitanya's Portfolio Contact Form.
                                 </p>
 
                             </td>
