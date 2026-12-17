@@ -86,9 +86,11 @@ body {
 }
 
 .profile-img {
+    display: block;
     width: 320px;
     height: 320px;
     max-width: 100%;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
     border: 5px solid rgba(255, 255, 255, 0.95);
     box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
@@ -893,7 +895,6 @@ footer {
     .profile-img {
         width: 220px;
         height: 220px;
-        margin-top: 1.5rem;
     }
 
     .section-title {
